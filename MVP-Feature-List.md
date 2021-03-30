@@ -10,7 +10,7 @@ Hosted on a live link that never sleeps
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (booking a performance)
 
-# 3. Performances
+# 3. Spots
 Logged in users (with host privilege) can create Performances to advertise their music service (posting to be added)
 Performances will have:
 * Post Title
