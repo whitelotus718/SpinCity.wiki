@@ -10,9 +10,9 @@ Hosted on a live link that never sleeps
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (booking a performance)
 
-# 3. Spots
+# 3. Events
 Logged in users (with host privilege) can create Performances to advertise their music service (posting to be added)
-Performances will have:
+Events will have:
 * Post Title
 * Artist Name
 * Post body
@@ -21,8 +21,8 @@ Performances will have:
 * Location
 * Reviews related to it
 
-# 4. Bookings
-Users are able to book a reservation for a performance within availability range.
+# 4. Bids
+Users are able to bid a reservation for an event within availability range.
 
 # 5. Search
 Users are able to search for performances by city, state or zip code and get back a list of available spots
@@ -41,3 +41,4 @@ Discussion of two features that show off my technical abilities
 Discussion of both challenges faced and the way I solved them
 Code snippets to highlight the best code
 
+BONUS: Google Maps
